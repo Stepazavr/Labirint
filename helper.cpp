@@ -4,7 +4,7 @@
 std::string intVectorToString(const std::vector<int>& values) {
     std::string result;
     for (int value : values) {
-        result += std::to_string(value);
+        result += std::to_string(value) + " ";
     }
     return result;
 }
